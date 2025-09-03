@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sponsorship Opportunity - Epic Battle Arena</title>
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;500;700&family=Inter:wght@400;500;600;700&display=swap');
+    
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: 'Inter', sans-serif;
+        background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+        color: #ffffff;
+        line-height: 1.6;
+        overflow-x: hidden;
+    }
+
+    /* Animated Background */
+    .bg-effects {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: 
+            radial-gradient(circle at 20% 20%, rgba(255, 215, 0, 0.1) 0%, transparent 50%),
+            radial-gradient(circle at 80% 80%, rgba(255, 0, 100, 0.1) 0%, transparent 50%);
+        z-index: -1;
+    }
+
+    /* Header Section */
+    .hero-section {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 2rem;
+        position: relative;
+    }
+
+    .hero-title {
+        font-family: 'Orbitron', monospace;
+        font-size: clamp(2.5rem, 8vw, 6rem);
+        font-weight: 900;
+        background: linear-gradient(45deg, #FFD700, #FFA500, #FF6B35);
+        background-clip: text;
+        -webkit-background-clip: text;
+        color: transparent;
+        text-shadow: 0 0 40px rgba(255, 215, 0, 0.5);
+        margin-bottom: 1rem;
+        animation: heroGlow 2s ease-in-out infinite alternate;
+    }
+
+    .hero-subtitle {
+        font-size: clamp(1.2rem, 4vw, 2rem);
+        font-weight: 600;
+        color: #ffffff;
+        margin-bottom: 2rem;
+        opacity: 0.9;
+    }
+
+    .hero-description {
+        font-size: clamp(1rem, 2.5vw, 1.3rem);
+        max-width: 800px;
+        color: #cccccc;
+        margin-bottom: 3rem;
+    }
+
+    @keyframes heroGlow {
+        from { filter: drop-shadow(0 0 20px rgba(255, 215, 0, 0.8)); }
+        to { filter: drop-shadow(0 0 40px rgba(255, 215, 0, 1)); }
+    }
+
+    /* CTA Button */
+    .cta-button {
+        display: inline-block;
+        padding: 1rem 2.5rem;
+        background: linear-gradient(45deg, #FF6B35, #F7931E);
+        color: white;
+        text-decoration: none;
+        border-radius: 50px;
+        font-weight: 700;
+        font-size: 1.1rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        transition: all 0.3s ease;
+        box-shadow: 0 10px 30px rgba(255, 107, 53, 0.4);
+        position: relative;
+        overflow: hidden;
+    }
+
+    .cta-button:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 15px 40px rgba(255, 107, 53, 0.6);
+    }
+
+    .cta-button::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+        transition: left 0.5s;
+    }
+
+    .cta-button:hover::before {
+        left: 100%;
+    }
+
+    /* Stats Section */
+    .stats-section {
+        padding: 5rem 2rem;
+        background: rgba(0, 0, 0, 0.3);
+        backdrop-filter: blur(10px);
+    }
+
+    .stats-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 2rem;
+    }
+
+    .stat-card {
+        background: linear-gradient(145deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 20px;
+        padding: 2rem;
+        text-align: center;
+        backdrop-filter: blur(10px);
+        transition: all 0.3s ease;
+    }
+
+    .stat-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 40px rgba(255, 215, 0, 0.2);
+        border-color: rgba(255, 215, 0, 0.3);
+    }
+
+    .stat-number {
+        font-family: 'Orbitron', monospace;
+        font-size: 3rem;
+        font-weight: 900;
+        background: linear-gradient(45deg, #FFD700, #FFA500);
+        background-clip: text;
+        -webkit-background-clip: text;
+        color: transparent;
+        margin-bottom: 0.5rem;
+    }
+
+    .stat-label {
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: #ffffff;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    /* Benefits Section */
+    .benefits-section {
+        padding: 5rem 2rem;
+    }
+
+    .section-title {
+        font-family: 'Orbitron', monospace;
+        font-size: clamp(2rem, 5vw, 3.5rem);
+        font-weight: 900;
+        text-align: center;
+        margin-bottom: 3rem;
+        background: linear-gradient(45deg, #FF6B35, #FFD700);
+        background-clip: text;
+        -webkit-background-clip: text;
+        color: transparent;
+    }
+
+    .benefits-grid {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2rem;
+    }
+
+    .benefit-card {
+        background: linear-gradient(145deg, rgba(255, 107, 53, 0.1), rgba(255, 215, 0, 0.05));
+        border: 2px solid rgba(255, 215, 0, 0.2);
+        border-radius: 15px;
+        padding: 2rem;
+        transition: all 0.3s ease;
+    }
+
+    .benefit-card:hover {
+        transform: scale(1.02);
+        border-color: rgba(255, 215, 0, 0.5);
+        box-shadow: 0 10px 30px rgba(255, 215, 0, 0.2);
+    }
+
+    .benefit-icon {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+        display: block;
+    }
+
+    .benefit-title {
+        font-size: 1.3rem;
+        font-weight: 700;
+        color: #FFD700;
+        margin-bottom: 1rem;
+    }
+
+    .benefit-description {
+        color: #cccccc;
+        font-size: 1rem;
+    }
+
+    /* Sponsorship Tiers */
+    .tiers-section {
+        padding: 5rem 2rem;
+        background: rgba(0, 0, 0, 0.2);
+    }
+
+    .tiers-grid {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        gap: 2rem;
+    }
+
+    .tier-card {
+        background: linear-gradient(145deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
+        border: 2px solid rgba(255, 255, 255, 0.1);
+        border-radius: 20px;
+        padding: 2.5rem;
+        text-align: center;
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .tier-card.premium {
+        border-color: #FFD700;
+        transform: scale(1.05);
+    }
+
+    .tier-card.premium::before {
+        content: 'MOST POPULAR';
+        position: absolute;
+        top: 20px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: #FFD700;
+        color: #000;
+        padding: 5px 20px;
+        border-radius: 20px;
+        font-size: 0.8rem;
+        font-weight: 700;
+    }
+
+    .tier-card:hover {
+        transform: translateY(-5px);
+        border-color: rgba(255, 215, 0, 0.5);
+    }
+
+    .tier-card.premium:hover {
+        transform: scale(1.05) translateY(-5px);
+    }
+
+    .tier-name {
+        font-family: 'Orbitron', monospace;
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: #FFD700;
+        margin-bottom: 1rem;
+        margin-top: 1rem;
+    }
+
+    .tier-price {
+        font-size: 2.5rem;
+        font-weight: 900;
+        color: #ffffff;
+        margin-bottom: 2rem;
+    }
+
+    .tier-features {
+        list-style: none;
+        text-align: left;
+        margin-bottom: 2rem;
+    }
+
+    .tier-features li {
+        padding: 0.5rem 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        color: #cccccc;
+    }
+
+    .tier-features li::before {
+        content: '✓';
+        color: #FFD700;
+        font-weight: bold;
+        margin-right: 10px;
+    }
+
+    /* Contact Section */
+    .contact-section {
+        padding: 5rem 2rem;
+        text-align: center;
+    }
+
+    .contact-info {
+        max-width: 600px;
+        margin: 0 auto;
+        background: linear-gradient(145deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 20px;
+        padding: 3rem;
+        backdrop-filter: blur(10px);
+    }
+
+    .contact-title {
+        font-family: 'Orbitron', monospace;
+        font-size: 2rem;
+        font-weight: 700;
+        color: #FFD700;
+        margin-bottom: 1rem;
+    }
+
+    .contact-details {
+        font-size: 1.1rem;
+        color: #ffffff;
+        margin-bottom: 0.5rem;
+    }
+
+    .contact-details a {
+        color: #FFD700;
+        text-decoration: none;
+        transition: color 0.3s ease;
+    }
+
+    .contact-details a:hover {
+        color: #FFA500;
+    }
+
+    /* Floating Elements */
+    .floating-elements {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        z-index: -1;
+    }
+
+    .floating-element {
+        position: absolute;
+        background: rgba(255, 215, 0, 0.1);
+        border-radius: 50%;
+        animation: float 6s ease-in-out infinite;
+    }
+
+    .floating-element:nth-child(1) {
+        width: 80px;
+        height: 80px;
+        top: 20%;
+        left: 10%;
+        animation-delay: 0s;
+    }
+
+    .floating-element:nth-child(2) {
+        width: 60px;
+        height: 60px;
+        top: 60%;
+        right: 15%;
+        animation-delay: 2s;
+    }
+
+    .floating-element:nth-child(3) {
+        width: 40px;
+        height: 40px;
+        bottom: 30%;
+        left: 80%;
+        animation-delay: 4s;
+    }
+
+    @keyframes float {
+        0%, 100% { transform: translateY(0px) rotate(0deg); }
+        50% { transform: translateY(-20px) rotate(180deg); }
+    }
+
+    /* ======================================= */
+    /* MODIFIKASI RESPONSIVE          */
+    /* ======================================= */
+    @media (max-width: 768px) {
+        /* MODIFIKASI: Kurangi padding vertikal & horizontal untuk section agar tidak terlalu makan tempat */
+        .stats-section,
+        .benefits-section,
+        .tiers-section,
+        .contact-section {
+            padding: 3rem 1rem;
+        }
+
+        .hero-section {
+            padding: 1rem;
+        }
+
+        /* MODIFIKASI: Kurangi ukuran font untuk elemen yang besar agar proporsional */
+        .stat-number {
+            font-size: 2.5rem;
+        }
+
+        .tier-price {
+            font-size: 2rem;
+        }
+
+        /* MODIFIKASI: Kurangi padding internal kartu agar konten tidak terlalu rapat */
+        .stat-card,
+        .benefit-card {
+            padding: 1.5rem;
+        }
+
+        .tier-card {
+            padding: 2rem 1.5rem;
+        }
+
+        .contact-info {
+            padding: 2rem 1.5rem;
+        }
+
+        /* MODIFIKASI: Pastikan semua grid menjadi 1 kolom. `auto-fit` sudah menangani ini, tapi ini untuk penegasan */
+        .stats-container,
+        .benefits-grid,
+        .tiers-grid {
+            grid-template-columns: 1fr;
+            gap: 1.5rem; /* Kurangi jarak antar elemen */
+        }
+        
+        /* Sudah benar, nonaktifkan efek scale pada kartu premium */
+        .tier-card.premium {
+            transform: none;
+        }
+        
+        .tier-card.premium:hover {
+            transform: translateY(-5px);
+        }
+
+        /* MODIFIKASI: Sesuaikan posisi label 'MOST POPULAR' agar tidak tumpang tindih */
+        .tier-card.premium::before {
+            top: 15px;
+        }
+    }
+
+    /* MODIFIKASI TAMBAHAN: Untuk layar yang sangat kecil (lebar < 360px) */
+    @media (max-width: 360px) {
+        .hero-title {
+            /* Sedikit penyesuaian pada clamp agar tidak terlalu besar */
+            font-size: clamp(2rem, 10vw, 3rem);
+        }
+
+        .cta-button {
+            padding: 0.8rem 1.8rem;
+            font-size: 1rem;
+        }
+    }
+</style>
+</head>
+<body>
+    <div class="bg-effects"></div>
+    
+    <div class="floating-elements">
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <h1 class="hero-title">CALLING OUT SPONSORSHIPS</h1>
+        <h2 class="hero-subtitle">Join Most Epic Fighting Championship in FILKOM</h2>
+        <p class="hero-description">
+            Be part of the most anticipated fighting event of 2025. Reach thousands of engaged audiences, 
+            build brand awareness, and associate your brand with excitement, competition, and victory.
+        </p>
+        <a href="#contact" class="cta-button">Become Our Partner</a>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="stats-container">
+            <div class="stat-card">
+                <div class="stat-number">10K+</div>
+                <div class="stat-label">Expected Viewers</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">5K+</div>
+                <div class="stat-label">Live Audience</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">24</div>
+                <div class="stat-label">Hours Coverage</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">50+</div>
+                <div class="stat-label">Media Partners</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits-section">
+        <h2 class="section-title">Why Sponsor Us?</h2>
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <span class="benefit-icon">🎯</span>
+                <h3 class="benefit-title">Targeted Audience</h3>
+                <p class="benefit-description">
+                    Reach young, engaged demographics aged 18-35 who are passionate about sports, gaming, and entertainment.
+                </p>
+            </div>
+            <div class="benefit-card">
+                <span class="benefit-icon">📺</span>
+                <h3 class="benefit-title">Multi-Platform Exposure</h3>
+                <p class="benefit-description">
+                    Your brand will be featured across live streams, social media, promotional materials, and event merchandise.
+                </p>
+            </div>
+            <div class="benefit-card">
+                <span class="benefit-icon">🏆</span>
+                <h3 class="benefit-title">Brand Association</h3>
+                <p class="benefit-description">
+                    Associate your brand with excitement, competition, excellence, and the thrill of victory.
+                </p>
+            </div>
+            <div class="benefit-card">
+                <span class="benefit-icon">💡</span>
+                <h3 class="benefit-title">Creative Opportunities</h3>
+                <p class="benefit-description">
+                    Custom integration opportunities including naming rights, product placements, and interactive experiences.
+                </p>
+            </div>
+            <div class="benefit-card">
+                <span class="benefit-icon">📊</span>
+                <h3 class="benefit-title">Measurable Results</h3>
+                <p class="benefit-description">
+                    Detailed analytics and reporting to track your sponsorship ROI and audience engagement metrics.
+                </p>
+            </div>
+            <div class="benefit-card">
+                <span class="benefit-icon">🌟</span>
+                <h3 class="benefit-title">Premium Experience</h3>
+                <p class="benefit-description">
+                    VIP access, exclusive networking opportunities, and behind-the-scenes content for your team.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sponsorship Tiers -->
+    <section class="tiers-section">
+        <h2 class="section-title">Sponsorship Packages</h2>
+        <div class="tiers-grid">
+            <div class="tier-card">
+                <h3 class="tier-name">Bronze Partner</h3>
+                <div class="tier-price">$2,500</div>
+                <ul class="tier-features">
+                    <li>Logo on event materials</li>
+                    <li>Social media mentions</li>
+                    <li>5 event tickets</li>
+                    <li>Basic analytics report</li>
+                </ul>
+                <a href="#contact" class="cta-button">Get Started</a>
+            </div>
+            
+            <div class="tier-card premium">
+                <h3 class="tier-name">Gold Partner</h3>
+                <div class="tier-price">$7,500</div>
+                <ul class="tier-features">
+                    <li>Prominent logo placement</li>
+                    <li>Live stream integration</li>
+                    <li>Product placement opportunities</li>
+                    <li>15 VIP tickets</li>
+                    <li>Detailed analytics & insights</li>
+                    <li>Social media campaign</li>
+                </ul>
+                <a href="#contact" class="cta-button">Choose Gold</a>
+            </div>
+            
+            <div class="tier-card">
+                <h3 class="tier-name">Platinum Partner</h3>
+                <div class="tier-price">$15,000</div>
+                <ul class="tier-features">
+                    <li>Title sponsorship rights</li>
+                    <li>Custom activation space</li>
+                    <li>Naming rights opportunities</li>
+                    <li>30 VIP tickets + hospitality</li>
+                    <li>Full marketing partnership</li>
+                    <li>Exclusive content creation</li>
+                    <li>Year-long brand association</li>
+                </ul>
+                <a href="#contact" class="cta-button">Go Platinum</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="contact-info">
+            <h2 class="contact-title">Ready to Partner With Us?</h2>
+            <p class="contact-details">
+                <strong>Event Manager:</strong> <a href="mailto:farelsinagadare@student.ub.ac.id">farelsinagadare@student.ub.ac.id</a>
+            </p>
+            <p class="contact-details">
+                <strong>WhatsApp:</strong> <a href="https://wa.me/6281390224311">+62 813-9022-4311</a>
+            </p>
+            <p class="contact-details">
+                <strong>Instagram:</strong> <a href="https://www.instagram.com/imnot_farell/">@filkomundergroundfight</a>
+            </p>
+            <br>
+            <p style="color: #cccccc; font-size: 0.9rem;">
+                Custom packages available. Let's discuss how we can create the perfect partnership for your brand.
+            </p>
+        </div>
+    </section>
+
+    <script>
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Intersection Observer for scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all cards
+        document.querySelectorAll('.stat-card, .benefit-card, .tier-card').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(30px)';
+            card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(card);
+        });
+
+        // Counter animation for stats
+        function animateNumbers() {
+            const statNumbers = document.querySelectorAll('.stat-number');
+            
+            statNumbers.forEach(stat => {
+                const target = parseInt(stat.textContent.replace(/[^\d]/g, ''));
+                const suffix = stat.textContent.replace(/[\d]/g, '');
+                let current = 0;
+                const increment = target / 50;
+                
+                const updateNumber = () => {
+                    if (current < target) {
+                        current += increment;
+                        stat.textContent = Math.floor(current) + suffix;
+                        requestAnimationFrame(updateNumber);
+                    } else {
+                        stat.textContent = target + suffix;
+                    }
+                };
+                
+                updateNumber();
+            });
+        }
+
+        // Trigger number animation when stats section is visible
+        const statsObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateNumbers();
+                    statsObserver.unobserve(entry.target);
+                }
+            });
+        });
+
+        statsObserver.observe(document.querySelector('.stats-section'));
+    </script>
+</body>
+</html>
